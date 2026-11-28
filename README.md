@@ -2,6 +2,8 @@
 
 Tracks technical internship postings from curated GitHub repos and syncs them to a Notion database on a schedule.
 
+[Notion Database](https://app.notion.com/p/359884c617d180ed92b7c7a8dbbb3b5a?v=359884c617d181d8bd3a000ce323cc13&source=copy_link)
+
 ![Notion database screenshot](assets/demo.png)
 
 ## What it does
